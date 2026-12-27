@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#174b39">
+  <title>Kwari E-Market Volunteer Attendance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <section class="card">
+
+      <div class="logo">K</div>
+
+      <h1>KWARI E-MARKET</h1>
+      <p class="tagline">TRADE KWARI, CLOTHE THE WORLD</p>
+
+      <div class="divider"></div>
+
+      <h2>Volunteer Attendance</h2>
+
+      <p class="description">
+        Welcome! Please enter your details below
+        to record your attendance.
+      </p>
+
+      <form id="attendanceForm">
+
+        <label for="fullname">Full Name</label>
+        <input
+          type="text"
+          id="fullname"
+          placeholder="Enter your full name"
+          autocomplete="name"
+          required
+        >
+
+        <label for="phone">Phone Number</label>
+        <input
+          type="tel"
+          id="phone"
+          placeholder="Enter your phone number"
+          autocomplete="tel"
+          required
+        >
+
+        <button type="submit" id="submitButton">
+          Submit Attendance
+        </button>
+
+      </form>
+
+      <div id="message" role="status"></div>
+
+      <p class="footer">
+        Kwari E-Market Volunteer Registration
+      </p>
+
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
