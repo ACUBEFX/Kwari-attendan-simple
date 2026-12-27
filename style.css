@@ -1,0 +1,142 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f2;
+  color: #183b30;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.card {
+  width: 100%;
+  max-width: 460px;
+  background: white;
+  padding: 35px 28px;
+  border-radius: 18px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.logo {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  background: #174b39;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 23px;
+  letter-spacing: 2px;
+  margin: 0;
+  color: #174b39;
+}
+
+.tagline {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #b38a35;
+  margin: 10px 0 25px;
+}
+
+.divider {
+  height: 1px;
+  background: #e6ece8;
+  margin-bottom: 25px;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.description {
+  color: #66736d;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+form {
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin: 20px 0 8px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #dce5df;
+  border-radius: 9px;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #247653;
+}
+
+button {
+  width: 100%;
+  margin-top: 28px;
+  padding: 16px;
+  background: #174b39;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+#message {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  display: none;
+}
+
+#message.success {
+  display: block;
+  background: #e6f5eb;
+  color: #17643a;
+}
+
+#message.error {
+  display: block;
+  background: #fff0ed;
+  color: #a33225;
+}
+
+.footer {
+  margin-top: 28px;
+  font-size: 11px;
+  color: #929c96;
+}
